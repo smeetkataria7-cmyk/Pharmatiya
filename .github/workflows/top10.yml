@@ -19,6 +19,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Fetch pipeline from ClinicalTrials.gov
+        run: node scripts/fetch-pipeline.mjs
+
       - name: Build ranking
         run: node scripts/build-top10.mjs
 
@@ -26,6 +29,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/top10.json
+          git add data/pipeline-source.json data/top10.json
           git diff --cached --quiet || git commit -m "Refresh top 10 pipeline ranking"
           git push

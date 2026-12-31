@@ -1,4 +1,95 @@
 {
-  "updated": null,
-  "items": []
+  "updated": "2026-12-31T08:53:47.726Z",
+  "items": [
+    {
+      "rank": 1,
+      "company": "Merck Sharp & Dohme LLC",
+      "drug": "Pembrolizumab",
+      "indication": "Colorectal Neoplasms",
+      "stage": "Phase 3",
+      "activeTrials": 33,
+      "nctId": "NCT05239741"
+    },
+    {
+      "rank": 2,
+      "company": "AstraZeneca",
+      "drug": "Durvalumab",
+      "indication": "Hepatocellular Carcinoma",
+      "stage": "Phase 3",
+      "activeTrials": 32,
+      "nctId": "NCT03298451"
+    },
+    {
+      "rank": 3,
+      "company": "GlaxoSmithKline",
+      "drug": "Belantamab mafodotin",
+      "indication": "Multiple Myeloma",
+      "stage": "Phase 3",
+      "activeTrials": 20,
+      "nctId": "NCT06868654"
+    },
+    {
+      "rank": 4,
+      "company": "Amgen",
+      "drug": "Maridebart cafraglutide",
+      "indication": "Obesity Disease",
+      "stage": "Phase 3",
+      "activeTrials": 19,
+      "nctId": "NCT06987695"
+    },
+    {
+      "rank": 5,
+      "company": "AbbVie",
+      "drug": "Upadacitinib",
+      "indication": "Atopic Dermatitis",
+      "stage": "Phase 3",
+      "activeTrials": 18,
+      "nctId": "NCT06701331"
+    },
+    {
+      "rank": 6,
+      "company": "Eli Lilly and Company",
+      "drug": "Orforglipron",
+      "indication": "Hypertension",
+      "stage": "Phase 3",
+      "activeTrials": 18,
+      "nctId": "NCT06952530"
+    },
+    {
+      "rank": 7,
+      "company": "Merck Sharp & Dohme LLC",
+      "drug": "Sacituzumab tirumotecan",
+      "indication": "Non-small Cell Lung Cancer (NSCLC)",
+      "stage": "Phase 3",
+      "activeTrials": 17,
+      "nctId": "NCT06074588"
+    },
+    {
+      "rank": 8,
+      "company": "Novo Nordisk A/S",
+      "drug": "NNC0487-0111",
+      "indication": "Diabetes Mellitus",
+      "stage": "Phase 3",
+      "activeTrials": 15,
+      "nctId": "NCT07533175"
+    },
+    {
+      "rank": 9,
+      "company": "AbbVie",
+      "drug": "Telisotuzumab Adizutecan",
+      "indication": "Locally Advanced Unresectable or Metastatic Gastric Adenocarcinoma",
+      "stage": "Phase 3",
+      "activeTrials": 14,
+      "nctId": "NCT07155187"
+    },
+    {
+      "rank": 10,
+      "company": "AstraZeneca",
+      "drug": "Osimertinib",
+      "indication": "Carcinoma",
+      "stage": "Phase 3",
+      "activeTrials": 14,
+      "nctId": "NCT05120349"
+    }
+  ]
 }

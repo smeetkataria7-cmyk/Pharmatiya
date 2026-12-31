@@ -8,7 +8,7 @@ export const metadata = {
   robots: { index: false, follow: false },
 };
 
-type Item = { rank: number; company: string; drug: string; indication: string; stage: string };
+type Item = { rank: number; company: string; drug: string; indication: string; stage: string; nctId: string };
 
 export default function PipelinePage() {
   const items = top10.items as Item[];
@@ -31,6 +31,11 @@ export default function PipelinePage() {
       ) : (
         <>
           {updated && <p className="label tabular mt-10 text-faint">Last updated {updated}</p>}
+          <p className="measure mt-4 text-muted">
+            Built from public ClinicalTrials.gov registrations of recruiting or active trials. Each drug is the
+            first investigational drug listed in its trial, ranked by most advanced phase, then by the number of
+            active trials. Not validated against company disclosures. Each row links to its trial record.
+          </p>
           <div className="mt-8 overflow-x-auto">
             <table className="w-full min-w-[640px] border-collapse text-left">
               <thead>
@@ -49,7 +54,21 @@ export default function PipelinePage() {
                     <td className="py-4 pr-6">{item.company}</td>
                     <td className="py-4 pr-6">{item.drug}</td>
                     <td className="py-4 pr-6 text-muted">{item.indication}</td>
-                    <td className="py-4 whitespace-nowrap">{item.stage}</td>
+                    <td className="py-4 whitespace-nowrap">
+                      {item.stage}
+                      {item.nctId && (
+                        <>
+                          {" "}
+                          <a
+                            href={`https://clinicaltrials.gov/study/${item.nctId}`}
+                            className="text-accent underline underline-offset-4"
+                            rel="noopener"
+                          >
+                            {item.nctId}
+                          </a>
+                        </>
+                      )}
+                    </td>
                   </tr>
                 ))}
               </tbody>

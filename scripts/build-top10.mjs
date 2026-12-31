@@ -31,16 +31,27 @@ try {
   entries = [];
 }
 
+// Stage first, then how many active trials the drug has (more trials = further along),
+// then company and drug name so the order is stable between runs.
 const ranked = entries
   .filter((e) => e.stage in STAGE_ORDER)
   .sort(
     (a, b) =>
       STAGE_ORDER[b.stage] - STAGE_ORDER[a.stage] ||
+      (b.trialCount ?? 0) - (a.trialCount ?? 0) ||
       a.company.localeCompare(b.company) ||
       a.drug.localeCompare(b.drug),
   )
   .slice(0, 10)
-  .map((e, i) => ({ rank: i + 1, company: e.company, drug: e.drug, indication: e.indication, stage: e.stage }));
+  .map((e, i) => ({
+    rank: i + 1,
+    company: e.company,
+    drug: e.drug,
+    indication: e.indication,
+    stage: e.stage,
+    activeTrials: e.trialCount ?? 0,
+    nctId: e.nctId ?? "",
+  }));
 
 const output = {
   updated: entries.length ? new Date().toISOString() : null,
