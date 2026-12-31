@@ -56,6 +56,7 @@ export const nav = [
   { href: "/rwe-synopsis/", label: "RWE Synopsis" },
   { href: "/services/", label: "Services" },
   { href: "/evidence/", label: "Evidence" },
+  { href: "/pipeline/", label: "Pipeline" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
 ] as const;
